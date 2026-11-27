@@ -5,13 +5,14 @@
 <title>Above &amp; Beyond — Import &amp; Export</title>
 <style>@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:300 900;font-display:swap;src:url(woff2-01.woff2) format('woff2');}
 </style>
+<style>@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(space-grotesk-latin.woff2) format('woff2');}</style>
 <style>
 :root{
   --bg:#000000; --bg-2:#0b0b0d; --panel:#141416; --panel-2:#1c1c20;
   --line:rgba(190,194,204,.14); --line-2:rgba(190,194,204,.26);
   --ink:#f1f4f7; --muted:#9aa3ad; --faint:#697079;
   --teal:#2DD4BF; --teal-2:#10b3a3; --cyan:#46b6e8; --gold:#EE7642; --brand:#E8A020;
-  --display:"Nunito Sans",system-ui,sans-serif; --body:"Nunito Sans",system-ui,sans-serif;
+  --display:"Nunito Sans",system-ui,sans-serif; --body:"Nunito Sans",system-ui,sans-serif; --accent:"Space Grotesk","Nunito Sans",system-ui,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
@@ -264,6 +265,10 @@ footer .fr{font-size:13px;color:var(--faint);}
 
 .netchip b{white-space:nowrap;}
 .netchip.alt .sub2{white-space:nowrap;}
+</style>
+<style>
+/* Secondary font: Space Grotesk for small uppercase labels and numerals only. Everything else stays Nunito Sans. */
+.brand .tag,.eyebrow,.lc-mode,.netchip small,.sec-head .k,.cs-kick,.tile.gold .srow .sm,.pt .step,.step,.ribbon .num,.ribbon .num em,.svc-num{font-family:var(--accent)}
 </style>
 </head>
 <body>
